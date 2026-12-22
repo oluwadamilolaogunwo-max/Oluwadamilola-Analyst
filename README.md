@@ -1,4 +1,4 @@
-Hi, I'm Ogunwo Oluwadamilola 👋
+Hi, I'm Ogunwo Oluwadamilola
 
 Junior Data Analyst | Business & Financial Data Analysis
 
@@ -23,4 +23,4 @@ Excel | SQL | Power BI
 Let's Connect
 
 - Email: oluwadamilolaogunwo@gmail.com
-- LinkedIn: [Add your LinkedIn profile link]
+- LinkedIn: https://www.linkedin.com/in/defiola
